@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+chromadb
+langchain
+langchain-community
+watchdog
+flask
+pyngrok
+requests
+openai
+tiktoken
+jira
+python-dotenv
+fastapi
+uvicorn[standard]
